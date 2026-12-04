@@ -23,3 +23,7 @@ Sarışaban mübadili bir ailenin torunu olan Bayram Ülker, Fatma Ana’nın ge
 ## Samsun ve Ege’de iskân
 
 Lozan Mübadilleri Vakfı’nın eski Sarışaban sayfası, kazadan gelen mübadillerin Samsun’a ve Ege Bölgesi’nin tütün yetiştirilen yerlerine yerleştirildiğini belirtir. Samsun için Ordu Üniversitesi açık arşivindeki bir çalışma daha ayrıntılı yer adları verir. Çalışma, Nedirli ve Beklemiş’ten gelenlerin Ökse’ye, Muradlı’dan gelenlerin Sarıbıyık’a yerleştirildiğini aktarır. [Lozan Mübadilleri Vakfı, arşiv kopyası](https://web.archive.org/web/20260216181803/http://www.lozanmubadilleri.org.tr/mubadele-bolgeleri/sarisaban/) · [Ordu Üniversitesi açık arşivi](https://earsiv.odu.edu.tr/jspui/bitstream/11489/601/1/10417431.pdf)
+
+## Mübadele ve vatandaşlık
+
+Lozan Sözleşmesi’nin mübadillerin vatandaşlığını nasıl değiştirdiği ve bunun bugün soy bağı üzerinden yapılan başvurulara etkisi. [Mübadele ve vatandaşlık]({{< relref "/vatandaslik" >}})
